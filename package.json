@@ -1,0 +1,14 @@
+{
+  "name": "codealpha_eventregistration",
+  "version": "1.0.0",
+  "description": "CodeAlpha Task 2 - Event Registration System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "express": "^4.21.2"
+  }
+}
